@@ -1,0 +1,8 @@
+Delivery | Tracking
+An order may be pending, shipped, out for delivery, delivered or delayed. The carrier tracking record is the authoritative source for shipment status. If tracking information is unavailable, contact support.
+
+Delivery | Delays
+If the order has not arrived by the estimated delivery date, contact support with the order number. Delivery estimates are not guarantees.
+
+Delivery | Missing parcel
+If tracking says delivered but the parcel is missing, check the delivery location and contact support so a representative can investigate.

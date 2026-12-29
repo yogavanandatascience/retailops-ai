@@ -1,0 +1,2 @@
+Internal | Staff escalation
+Staff-only workflow: route cases with damaged goods or missing parcels to the Tier 2 queue. Do not share internal queue names with shoppers.

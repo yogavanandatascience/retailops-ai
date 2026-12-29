@@ -1,0 +1,8 @@
+Validation in the build environment
+- 18 Python unit/integration tests passed (see test_results.txt).
+- 12 of 12 synthetic benchmark cases passed in demo mode (see evaluation_demo.json).
+- JavaScript syntax check passed; API route and static file serving checked.
+- Semantic retrieval path tested using mocked vectors; model plan/selection and fallback tested using mocks.
+- Real Ollama models were not installed in the build environment. Run the Ollama benchmark locally.
+- Full graphical browser smoke test could not run: Chromium executable was unavailable. Use the checks in step 06 on your machine.
+These results do not demonstrate production or real-model accuracy.

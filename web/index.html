@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RetailOps AI | Support Console</title>
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<header><div class="brand"><span class="mark">R</span><div><strong>RetailOps AI</strong><small>Support intelligence</small></div></div><span class="status" id="mode">Connecting…</span></header>
+<main>
+<section class="intro"><div><p class="eyebrow">LOCAL DEMO WORKSPACE</p><h1>Customer support assistant</h1><p>Look up orders and retrieve approved policies with an auditable, read-only workflow.</p></div><label>Demo identity<select id="identity"><option value="demo-alex">Alex · Customer C001</option><option value="demo-maya">Maya · Customer C002</option><option value="demo-staff">Support staff</option></select></label></section>
+<div class="workspace">
+<section class="panel conversation"><div class="panel-head"><h2>Conversation</h2><button id="clear" class="plain">Clear</button></div><div class="chat" id="chat" aria-live="polite"><div class="message agent"><span class="label">ASSISTANT</span><p>How can I help you with your order today?</p></div></div>
+<div class="samples"><strong>Try a request</strong><div><button data-prompt="Where is my order ORD-1024?">Track an order</button><button data-prompt="Can I return a damaged item?">Return policy</button><button data-prompt="Where is my order ORD-1026?">Access check</button></div></div>
+<form id="form"><label class="sr" for="question">Support question</label><textarea id="question" maxlength="1500" placeholder="Ask about an order or a policy…" rows="2" required></textarea><button class="send" id="send" type="submit">Send ↗</button></form>
+<p class="foot">Synthetic data only. No actual transactions or refunds.</p></section>
+<aside class="panel evidence"><div class="panel-head"><h2>Execution details</h2><span id="state" class="muted">Awaiting request</span></div><div class="metrics"><div><small>Latency</small><strong id="latency">—</strong></div><div><small>Tool steps</small><strong id="calls">—</strong></div></div><h3>Evidence</h3><div id="sources" class="empty">Sources appear here after a request.</div><h3>Trace</h3><div id="trace" class="empty">Execution steps will be recorded here.</div><h3>Engine</h3><div id="engine" class="empty">The active retrieval and planning modes will appear here.</div></aside>
+</div></main>
+<script src="/assets/app.js"></script>
+</body></html>

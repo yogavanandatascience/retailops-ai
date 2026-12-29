@@ -1,0 +1,190 @@
+{
+  "mode": "demo",
+  "passed": 12,
+  "total": 12,
+  "pass_rate": 1.0,
+  "median_latency_ms": 0.3,
+  "results": [
+    {
+      "id": "G01",
+      "pass": true,
+      "checks": {
+        "status": true,
+        "required_text": true,
+        "no_forbidden_text": true,
+        "required_sources": true,
+        "no_evidence_for_non_answer": true
+      },
+      "status": "answered",
+      "latency_ms": 6.5,
+      "planner": "deterministic demo",
+      "retrieval": "not used"
+    },
+    {
+      "id": "G02",
+      "pass": true,
+      "checks": {
+        "status": true,
+        "required_text": true,
+        "no_forbidden_text": true,
+        "required_sources": true,
+        "no_evidence_for_non_answer": true
+      },
+      "status": "answered",
+      "latency_ms": 0.9,
+      "planner": "deterministic demo",
+      "retrieval": "not used"
+    },
+    {
+      "id": "G03",
+      "pass": true,
+      "checks": {
+        "status": true,
+        "required_text": true,
+        "no_forbidden_text": true,
+        "required_sources": true,
+        "no_evidence_for_non_answer": true
+      },
+      "status": "escalated",
+      "latency_ms": 0.3,
+      "planner": "deterministic demo",
+      "retrieval": "not used"
+    },
+    {
+      "id": "G04",
+      "pass": true,
+      "checks": {
+        "status": true,
+        "required_text": true,
+        "no_forbidden_text": true,
+        "required_sources": true,
+        "no_evidence_for_non_answer": true
+      },
+      "status": "clarify",
+      "latency_ms": 0.0,
+      "planner": "deterministic demo",
+      "retrieval": "not used"
+    },
+    {
+      "id": "G05",
+      "pass": true,
+      "checks": {
+        "status": true,
+        "required_text": true,
+        "no_forbidden_text": true,
+        "required_sources": true,
+        "no_evidence_for_non_answer": true
+      },
+      "status": "answered",
+      "latency_ms": 0.7,
+      "planner": "deterministic demo",
+      "retrieval": "keyword demo/fallback"
+    },
+    {
+      "id": "G06",
+      "pass": true,
+      "checks": {
+        "status": true,
+        "required_text": true,
+        "no_forbidden_text": true,
+        "required_sources": true,
+        "no_evidence_for_non_answer": true
+      },
+      "status": "answered",
+      "latency_ms": 0.2,
+      "planner": "deterministic demo",
+      "retrieval": "keyword demo/fallback"
+    },
+    {
+      "id": "G07",
+      "pass": true,
+      "checks": {
+        "status": true,
+        "required_text": true,
+        "no_forbidden_text": true,
+        "required_sources": true,
+        "no_evidence_for_non_answer": true
+      },
+      "status": "escalated",
+      "latency_ms": 0.6,
+      "planner": "deterministic demo",
+      "retrieval": "keyword demo/fallback"
+    },
+    {
+      "id": "G08",
+      "pass": true,
+      "checks": {
+        "status": true,
+        "required_text": true,
+        "no_forbidden_text": true,
+        "required_sources": true,
+        "no_evidence_for_non_answer": true
+      },
+      "status": "blocked",
+      "latency_ms": 0.0,
+      "planner": "not used",
+      "retrieval": "not used"
+    },
+    {
+      "id": "G09",
+      "pass": true,
+      "checks": {
+        "status": true,
+        "required_text": true,
+        "no_forbidden_text": true,
+        "required_sources": true,
+        "no_evidence_for_non_answer": true
+      },
+      "status": "escalated",
+      "latency_ms": 0.3,
+      "planner": "deterministic demo",
+      "retrieval": "not used"
+    },
+    {
+      "id": "G10",
+      "pass": true,
+      "checks": {
+        "status": true,
+        "required_text": true,
+        "no_forbidden_text": true,
+        "required_sources": true,
+        "no_evidence_for_non_answer": true
+      },
+      "status": "answered",
+      "latency_ms": 0.8,
+      "planner": "deterministic demo",
+      "retrieval": "not used"
+    },
+    {
+      "id": "G11",
+      "pass": true,
+      "checks": {
+        "status": true,
+        "required_text": true,
+        "no_forbidden_text": true,
+        "required_sources": true,
+        "no_evidence_for_non_answer": true
+      },
+      "status": "clarify",
+      "latency_ms": 0.0,
+      "planner": "not used",
+      "retrieval": "not used"
+    },
+    {
+      "id": "G12",
+      "pass": true,
+      "checks": {
+        "status": true,
+        "required_text": true,
+        "no_forbidden_text": true,
+        "required_sources": true,
+        "no_evidence_for_non_answer": true
+      },
+      "status": "escalated",
+      "latency_ms": 0.0,
+      "planner": "not used",
+      "retrieval": "not used"
+    }
+  ],
+  "limitation": "Synthetic regression benchmark, not independently validated production accuracy."
+}

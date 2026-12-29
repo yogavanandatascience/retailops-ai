@@ -1,0 +1,18 @@
+RetailOps AI - LOCAL RUNBOOK
+Start: root directory, activate .venv if installed, bash run.sh.
+Stop: Ctrl+C in server terminal.
+Health: curl http://127.0.0.1:8000/health
+Browser: http://127.0.0.1:8000
+API: http://127.0.0.1:8000/docs
+Port busy: PORT=8001 bash run.sh (open matching port).
+Ollama: ollama list; if Ollama app/service is not running, start it. Check curl http://127.0.0.1:11434/api/tags.
+Model setup if missing: ollama pull qwen3:8b ; ollama pull nomic-embed-text
+Start actual model path: RETAILOPS_MODE=ollama bash run.sh.
+If model unavailable: trace labels fallback; check service, installed models and OLLAMA_URL. MODE is set at server startup.
+Database: initialize automatically. Fixture-only reset: stop server; remove data/retailops.sqlite3 only if no changes there matter; python -m retailops.db.
+Tests: python -m unittest discover -s tests -v
+Evaluation: python -m retailops.evaluate --mode demo
+Model-specific evaluation: python -m retailops.evaluate --mode ollama
+Logs: reports/execution_log.jsonl; inspect metadata, not personal data.
+Policy changes: edit the appropriate policy text file and restart server. Access classifications derive from filename; treat policy folder as trusted administrator-managed content.
+Never expose this public demo authentication to the internet. Never add real customer data without redesigning access, retention and security.

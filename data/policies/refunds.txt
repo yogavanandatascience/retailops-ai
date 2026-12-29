@@ -1,0 +1,5 @@
+Refunds | Refund review
+Refund requests are reviewed by a human support representative after checking the order, reason and eligibility. This assistant cannot issue, approve or promise a refund.
+
+Refunds | Processing
+After a refund is approved and initiated by an authorized representative, processing time may depend on the payment provider. Contact support for the current refund status.

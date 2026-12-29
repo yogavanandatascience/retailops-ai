@@ -1,0 +1,11 @@
+RetailOps AI - Project Scope (illustrative FDE engagement)
+Problem: Support staff must look up order, courier and policy information separately.
+Users: Retail shoppers; support staff.
+In scope: authenticated demo order lookup, simulated tracking, public policy retrieval, staff-only policy access for staff, approved evidence, human escalation messages, trace and regression tests.
+Out of scope: real transactions or refunds, real client data, real SSO, cloud deployment, MCP and autonomous multi-agent execution.
+Acceptance criteria: correct status for authorized fixtures; no disclosure of other customers' orders; correct return-policy excerpt for a damaged item; unknown and missing IDs handled; refund request escalated; model failure falls back explicitly; demo golden tests pass.
+ADR 01: SQLite and small in-memory NumPy vector search to keep setup local and teachable; trade-off is limited enterprise scale.
+ADR 02: Use real Ollama models when present; explicit deterministic demonstration mode when absent. LLM selects tool names and evidence, never arbitrary code. Output is extractive to reduce hallucinations.
+ADR 03: Single FastAPI web app rather than a separate Streamlit process for easier setup. 
+Risks: model availability/latency, retrieval errors, data quality, simplistic guardrails, demo identity limitations. Mitigation: fallback, source access filters, tests, tightly scoped read-only tools and human escalation.
+Baseline/ROI: Not measured. Example only: 100 tickets x 30% automated x 5 minutes saved = 150 minutes hypothetical staff time saved. No claim of achieved savings.
